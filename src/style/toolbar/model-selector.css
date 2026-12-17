@@ -1,5 +1,5 @@
 /*
- * Input toolbar: one row of native chip buttons whose menus open on click.
+ * Input toolbar: native chip buttons whose menus open on click.
  * Shared chip and menu styles live here; each control's file adds its own modifiers.
  */
 .claudian-input-toolbar {
@@ -10,6 +10,15 @@
   gap: 2px;
   min-width: 0;
   padding: 4px 6px 6px;
+}
+
+/* The docked composer lets controls wrap as the pane narrows. */
+.claudian-active-input-slot .claudian-input-toolbar {
+  flex-wrap: wrap;
+}
+
+.claudian-active-input-slot .claudian-toolbar-chip-anchor {
+  max-inline-size: 100%;
 }
 
 /* Narrow composers keep the model name and drop reasoning and fast-mode details (input box container). */
